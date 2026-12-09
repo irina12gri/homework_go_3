@@ -132,7 +132,6 @@ func DeferBeforePanic() (events []string) {
 	}()
 	events = append(events, "body")
 	panic("panic")
-	return events
 }
 
 // 12. RecoverOutsideDefer вызывает recover в обычном коде.
